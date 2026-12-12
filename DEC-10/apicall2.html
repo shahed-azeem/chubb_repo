@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 30px 40px;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            font-size: 32px;
+            margin-top: 10px;
+            margin-bottom: 25px;
+        }
+
+        #loadBtn {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            font-size: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #loadBtn:hover {
+            background-color: #1d4ed8;
+        }
+
+        #status {
+            margin-top: 15px;
+            margin-bottom: 25px;
+            font-size: 16px;
+            color: #222;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 25px 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin: 10px 0;
+            color: #111;
+        }
+
+        .category {
+            color: #555;
+            font-size: 15px;
+            margin: 8px 0;
+        }
+
+        .price {
+            color: #15803d;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .info {
+            font-size: 14px;
+            color: #333;
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <button id="loadBtn">Load Products</button>
+    <p id="status"></p>
+
+    <div id="productsContainer" class="grid"></div>
+
+    <script>
+        const loadBtn = document.getElementById("loadBtn");
+        const statusText = document.getElementById("status");
+        const productsContainer = document.getElementById("productsContainer");
+
+        loadBtn.addEventListener("click", () => {
+            statusText.textContent = "Loading...";
+
+            fetch("https://dummyjson.com/products?limit=12")
+                .then(response => response.json())
+                .then(data => {
+                    const products = data.products;
+                    statusText.textContent = `${products.length} products loaded`;
+                    productsContainer.innerHTML = "";
+
+                    products.forEach(product => {
+                        const card = document.createElement("div");
+                        card.className = "card";
+
+                        card.innerHTML = `
+                            <img src="${product.thumbnail}" alt="${product.title}">
+                            <h3>${product.title}</h3>
+                            <p class="category">${product.category}</p>
+                            <p class="price">$${product.price}</p>
+                            <p class="info">Rating: ${product.rating}/5</p>
+                            <p class="info">Stock: ${product.stock}</p>
+                        `;
+
+                        productsContainer.appendChild(card);
+                    });
+                })
+                .catch(error => {
+                    statusText.textContent = "Failed to load products.";
+                    console.error(error);
+                });
+        });
+    </script>
+
+</body>
+</html>

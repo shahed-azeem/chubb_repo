@@ -1,0 +1,42 @@
+<div class="portal-card">
+  <h1>Student Marks Management</h1>
+
+  <!-- Parent Summary Box -->
+  <section class="panel">
+    <h2>Parent Component – Result Summary</h2>
+    <hr />
+    <div class="row">
+      <span>Student Name</span>
+      <span>{{ studentName() }}</span>
+    </div>
+    <div class="row">
+      <span>Total Marks</span>
+      <strong>{{ totalMarks() }} / 300</strong>
+    </div>
+    <div class="row">
+      <span>Percentage</span>
+      <strong>{{ percentage() }}%</strong>
+    </div>
+    <div class="row">
+      <span>Result</span>
+      <strong [class.pass]="result() === 'PASS'" [class.fail]="result() === 'FAIL'">
+        {{ result() }}
+      </strong>
+    </div>
+  </section>
+
+  <!-- Data Flow Indicators -->
+  <div class="flow-badges">
+    <span>↓ <code>input()</code></span>
+    <span>↑ <code>output()</code></span>
+  </div>
+
+  <!-- Child Component -->
+  <app-marks-update
+    [math]="math()"
+    [science]="science()"
+    [english]="english()"
+    (marksChanged)="onMarksChanged($event)"
+    (resetClicked)="onResetMarks()"
+  />
+</div>

@@ -1,0 +1,87 @@
+<div class="container">
+  <h2>Product Inventory</h2>
+
+  <div class="controls">
+    <button (click)="toggleProducts()">
+      {{ showProducts ? 'Hide Products' : 'Show Products' }}
+    </button>
+    <button class="danger" (click)="clearAllProducts()" [disabled]="products.length === 0">
+      Clear All Products
+    </button>
+  </div>
+
+  @if (showProducts) {
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>ID</th>
+          <th>Product</th>
+          <th>Price (₹)</th>
+          <th>Stock</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (product of products; track product.id) {
+          <tr>
+            <td>{{ $index + 1 }}</td>
+            <td>{{ product.id }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.price }}</td>
+            <td>{{ product.stock }}</td>
+            <td>
+              @if (product.stock > 5) {
+                <span class="badge in-stock">In Stock</span>
+              } @else if (product.stock >= 1 && product.stock <= 5) {
+                <span class="badge low-stock">Low Stock</span>
+              } @else {
+                <span class="badge out-of-stock">Out of Stock</span>
+              }
+            </td>
+            <td>
+              <button class="danger" (click)="deleteProduct(product.id)">Delete</button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="7" class="empty-message">No products available</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+
+  <div class="category-section">
+    <h3>Category Information</h3>
+    <div class="category-buttons">
+      <button (click)="selectCategory('Electronics')" [class.active]="selectedCategory === 'Electronics'">
+        Electronics
+      </button>
+      <button (click)="selectCategory('Accessories')" [class.active]="selectedCategory === 'Accessories'">
+        Accessories
+      </button>
+      <button (click)="selectCategory('Furniture')" [class.active]="selectedCategory === 'Furniture'">
+        Furniture
+      </button>
+    </div>
+
+    <div class="category-info">
+      @switch (selectedCategory) {
+        @case ('Electronics') {
+          <p><strong>Electronics:</strong> Computing devices, smartphones, and display hardware with manufacturer warranty.</p>
+        }
+        @case ('Accessories') {
+          <p><strong>Accessories:</strong> Essential peripherals including mechanical keyboards, mice, cables, and adapters.</p>
+        }
+        @case ('Furniture') {
+          <p><strong>Furniture:</strong> Ergonomic office chairs, standing desks, and workstation organizers.</p>
+        }
+        @default {
+          <p>Select a category above to view details.</p>
+        }
+      }
+    </div>
+  </div>
+</div>

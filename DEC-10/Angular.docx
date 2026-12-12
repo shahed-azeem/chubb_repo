@@ -1,0 +1,31 @@
+1. What is Angular?
+
+Angular is an open-source, TypeScript-based front-end web application framework developed and maintained by Google. It is designed for building dynamic, scalable Single-Page Applications (SPAs) where content updates smoothly on a single HTML page without reloading the entire browser window.
+
+2. Advantages of using Angular Framework
+
+* Built-in TypeScript Support: Uses TypeScript by default, catching type errors early during development and improving code readability and tooling support.
+* Complete All-in-One Framework: Includes built-in solutions for routing, form handling, HTTP client requests, and state or dependency management out of the box, reducing reliance on third-party libraries.
+* Two-Way Data Binding: Automatically synchronizes data between the component class (model) and the HTML template (view), reducing boilerplate DOM manipulation code.
+* Dependency Injection (DI): Provides a built-in DI system that makes services modular, reusable, and easy to test.
+* Angular CLI: Offers a powerful command-line tool to quickly generate components, services, builds, and tests with standardized project structure.
+
+
+
+3. What is Component Driven Architecture?
+
+Component-Driven Architecture is a design approach where the entire user interface is broken down into small, self-contained, reusable building blocks called components.
+
+In Angular, each component encapsulates three core parts:
+
+* HTML Template: Defines the visual layout and structure.
+* CSS or SCSS Styles: Controls the appearance scoped specifically to that component.
+* TypeScript Class: Holds the data properties and business logic.
+
+For example, a webpage can be assembled from separate NavbarComponent, SidebarComponent, ProductCardComponent, and FooterComponent pieces that can be reused across different screens and maintained independently.
+
+4. What is Routing in Angular?
+
+Routing in Angular is the mechanism that lets users navigate between different views or components within a Single-Page Application based on the browser URL, without triggering a full page reload.
+
+Managed by Angular's router package, routing maps specific URL paths (such as /home, /products, or /profile) to their corresponding components and swaps them inside a router-outlet placeholder while preserving browser history (Back and Forward buttons) and supporting route guards for authentication.

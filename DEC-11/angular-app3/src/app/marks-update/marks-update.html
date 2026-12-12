@@ -1,0 +1,35 @@
+<section class="panel">
+  <h2>Child Component – Update Marks</h2>
+  <hr />
+
+  <div class="row">
+    <strong>Mathematics</strong>
+    <div class="controls">
+      <button type="button" (click)="changeMark('math', -1)">−</button>
+      <span class="score">{{ math() }}</span>
+      <button type="button" (click)="changeMark('math', 1)">+</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <strong>Science</strong>
+    <div class="controls">
+      <button type="button" (click)="changeMark('science', -1)">−</button>
+      <span class="score">{{ science() }}</span>
+      <button type="button" (click)="changeMark('science', 1)">+</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <strong>English</strong>
+    <div class="controls">
+      <button type="button" (click)="changeMark('english', -1)">−</button>
+      <span class="score">{{ english() }}</span>
+      <button type="button" (click)="changeMark('english', 1)">+</button>
+    </div>
+  </div>
+
+  <button type="button" class="reset-btn" (click)="resetMarks()">
+    Reset Marks
+  </button>
+</section>  

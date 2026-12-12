@@ -1,0 +1,97 @@
+.container {
+  max-width: 850px;
+  margin: 20px auto;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.controls, .category-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover:not(:disabled) {
+  background-color: #e2e6ea;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.danger {
+  background-color: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+button.danger:hover:not(:disabled) {
+  background-color: #bb2d3b;
+}
+
+button.active {
+  background-color: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+th {
+  background-color: #f1f3f5;
+}
+
+.empty-message {
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+  padding: 20px;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.in-stock {
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+
+.low-stock {
+  background-color: #fff3cd;
+  color: #664d03;
+}
+
+.out-of-stock {
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+.category-section {
+  padding: 16px;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #fafafa;
+}

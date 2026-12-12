@@ -1,0 +1,67 @@
+Understanding APIs and HTTP Methods
+
+1. What is an API and How Does It Work?
+
+When we use everyday applications like Facebook, Instagram, or Amazon, we interact directly with the user interface—the screens, buttons, posts, and comment boxes we see on our phones or computers. However, all the actual information behind those screens (user profiles, posts, comments, likes, product listings) lives inside a Database (DB).
+
+The user interface on our screen does not connect directly to the database. Letting any app screen access a database directly would create serious security risks and make managing data chaotic. Instead, there is a middle layer sitting between the application screen and the database called an API (Application Programming Interface).
+
+The basic flow works in three steps:
+
+* The User Interface (Frontend): Apps like Facebook, Instagram, or Amazon display the screen where a user clicks a button or loads a page.
+* The API (The Middleman): When the user performs an action on the screen, the app sends a request to the API. The API receives that request, checks what the user wants to do, and communicates with the database.
+* The Database (DB): The database stores, updates, fetches, or deletes the requested information and sends the result back through the API so the screen can update for the user.
+
+
+
+In short, an API acts as a messenger between the screen we see and the database storing all the data.
+
+2. HTTP Verbs and Methods
+
+For the frontend application to tell the API what kind of action it wants to perform on the database, it uses HTTP Verbs (also called HTTP Methods). These four core methods match the four basic operations needed to manage data in a database:
+
+* GET (Pull data from DB): Fetches existing information from the database to display on the screen.
+* POST (Insert data into DB): Sends new information to the API so it can be saved as a new record in the database.
+* PUT (Update data in DB): Modifies or changes information that already exists inside the database.
+* DELETE (Delete data from DB): Permanently removes existing information from the database.
+
+
+
+3. Real-World Examples (Using Social Media)
+
+Looking at a platform like Facebook makes it easy to see how every single button or screen action triggers a specific HTTP method behind the scenes:
+
+GET (Pulling Data)
+Whenever you open an app and need to view existing content, a GET request runs in the background.
+
+* Opening the Landing Screen: As soon as you open Facebook, Instagram, or Amazon, the app sends a GET request to the API. The API pulls your feed, posts, or product listings from the database and displays them on your screen. Nothing new is being saved or changed; you are only reading data.
+
+
+
+POST (Inserting New Data)
+Whenever you add something new to the platform, a POST request sends that new data to the database.
+
+* Creating a Facebook Post: Typing a status and hitting post sends a POST request to insert that new post into the database.
+* Commenting on a Post: Writing a comment sends a POST request to save that comment under the post.
+* Liking a Comment: Clicking the like button creates a new like entry in the database using POST.
+* Sharing a Post: Sharing someone else's post inserts a new shared post record into the database via POST.
+
+
+
+PUT (Updating Existing Data)
+Whenever you make changes to something you already created earlier, a PUT request is used.
+
+* Modifying a Facebook Post: If you spot a typo after publishing a post and edit the text, the app sends a PUT request. The API locates that existing post in the database and updates it with your new text.
+* Modifying a Comment: Editing an existing comment similarly triggers a PUT request to overwrite the old comment text in the database.
+
+
+
+DELETE (Removing Data)
+Whenever you want to remove something from the platform, a DELETE request handles it.
+
+* Deleting a Facebook Post: Choosing to delete one of your posts sends a DELETE request through the API, removing that post record from the database so it no longer appears on anyone's screen.
+* Deleting a Comment: Removing a comment you left on a post sends a DELETE request to erase that comment from the database.
+
+
+
+Every time we interact with an application, our action follows a clear path: Screen Action -> HTTP Method (GET, POST, PUT, DELETE) -> API -> Database (DB). Whether we are simply loading a landing page, publishing a post, editing a comment, or deleting old content, the API relies on these four HTTP verbs to translate our clicks into exact database operations.
