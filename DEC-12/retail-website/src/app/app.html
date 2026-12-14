@@ -1,0 +1,17 @@
+<header class="navbar">
+  <div class="logo"><strong>Retail Website</strong></div>
+  <nav>
+    <a routerLink="/home">Home</a>
+    <a routerLink="/products">Products</a>
+    <a routerLink="/about-us">About Us</a>
+    <a routerLink="/contact-us">Contact Us</a>
+  </nav>
+  <div class="search-box">
+    <input type="text" [(ngModel)]="searchQuery" placeholder="Search products..." (keyup.enter)="onSearch()">
+    <button (click)="onSearch()">Search</button>
+  </div>
+</header>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>

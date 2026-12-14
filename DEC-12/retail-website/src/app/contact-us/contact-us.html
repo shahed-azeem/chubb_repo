@@ -1,0 +1,35 @@
+<h2>Contact Us</h2>
+<p><strong>Email:</strong> support@retailwebsite.com | <strong>Phone:</strong> +91 98765 43210</p>
+<hr>
+
+<h3>Send us a Message</h3>
+<form #contactForm="ngForm" (ngSubmit)="submitForm()">
+  <label>Name:</label><br>
+  <input type="text" name="name" [(ngModel)]="contact.name" required #nameField="ngModel">
+  @if (nameField.invalid && nameField.touched) {
+    <p style="color: red;">Name is required.</p>
+  }
+  <br><br>
+
+  <label>Email:</label><br>
+  <input type="email" name="email" [(ngModel)]="contact.email" required email #emailField="ngModel">
+  @if (emailField.invalid && emailField.touched) {
+    <p style="color: red;">Enter a valid email.</p>
+  }
+  <br><br>
+
+  <label>Message:</label><br>
+  <textarea name="message" [(ngModel)]="contact.message" required #msgField="ngModel"></textarea>
+  @if (msgField.invalid && msgField.touched) {
+    <p style="color: red;">Message is required.</p>
+  }
+  <br><br>
+
+  <button type="submit" [disabled]="contactForm.invalid">Submit</button>
+</form>
+
+@if (submitted) {
+  <div style="margin-top: 15px; color: green;">
+    <strong>Thank you, {{ contact.name }}!</strong> Your message has been received.
+  </div>
+}

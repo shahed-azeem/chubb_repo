@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 2px solid #333;
+  background-color: #f8f9fa;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+.search-box input {
+  padding: 6px 12px;
+  border-radius: 15px;
+  border: 1px solid #333;
+}
+.container {
+  padding: 20px 30px;
+}

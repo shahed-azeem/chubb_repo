@@ -1,0 +1,23 @@
+<div class="banner">
+  <h2>Big Festive Sale! Up to 50% Off</h2>
+  <p>Shop top deals across all categories.</p>
+  <button routerLink="/products">Shop Now</button>
+</div>
+
+<h3>Shop by Category</h3>
+<div class="grid">
+  @for (cat of categories; track cat) {
+    <div class="card">{{ cat }}</div>
+  }
+</div>
+
+<h3>Today's Deals</h3>
+<div class="grid">
+  @for (deal of featuredDeals; track deal.name) {
+    <div class="card">
+      <h4>{{ deal.name }}</h4>
+      <p style="color: green;"><strong>{{ deal.discount }}</strong></p>
+      <p>Price: ₹{{ deal.price }}</p>
+    </div>
+  }
+</div>

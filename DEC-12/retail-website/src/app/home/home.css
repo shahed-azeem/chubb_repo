@@ -1,0 +1,19 @@
+.banner {
+  background-color: #232f3e;
+  color: white;
+  padding: 30px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+.grid {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 5px;
+  width: 180px;
+  text-align: center;
+}

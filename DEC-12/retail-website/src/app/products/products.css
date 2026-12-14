@@ -1,0 +1,11 @@
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 220px;
+  border-radius: 5px;
+}

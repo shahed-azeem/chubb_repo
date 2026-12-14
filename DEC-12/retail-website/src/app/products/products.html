@@ -1,0 +1,17 @@
+<h2>Product Search Results</h2>
+@if (searchTerm) {
+  <p>Showing results for: <strong>"{{ searchTerm }}"</strong></p>
+}
+
+<div class="product-list">
+  @for (item of filteredProducts; track item.id) {
+    <div class="product-card">
+      <h3>{{ item.name }}</h3>
+      <p>Category: {{ item.category }}</p>
+      <p>Rating: {{ item.rating }}</p>
+      <p><strong>Price: ₹{{ item.price }}</strong></p>
+    </div>
+  } @empty {
+    <p>No products matched your search.</p>
+  }
+</div>
