@@ -1,0 +1,47 @@
+<div class="container">
+  
+  <!-- Top Scoreboard Box -->
+  <div class="scoreboard">
+    <h2>Live Cricket Score</h2>
+    <h1>{{ totalRuns }}</h1>
+    <p>Total Runs</p>
+
+    <div class="run-buttons">
+      <button (click)="onAddRuns(1)">+1</button>
+      <button (click)="onAddRuns(4)">+4</button>
+      <button (click)="onAddRuns(6)">+6</button>
+    </div>
+
+    <div class="reset-row">
+      <button (click)="onReset()">Reset Score</button>
+    </div>
+  </div>
+
+  <!-- Bottom Two Subscriber Boxes -->
+  <div class="subscribers-row">
+    
+    <!-- Subscriber 1 -->
+    <div class="sub-box">
+      <h3>Subscriber 1</h3>
+      <p class="sub-value" *ngIf="sub1Score === null">—</p>
+      <p class="sub-value" *ngIf="sub1Score !== null">{{ sub1Score }}</p>
+      
+      <button (click)="subscribeOne()" [disabled]="sub1Subscription !== null">
+        {{ sub1Subscription ? 'Subscribed' : 'Subscribe' }}
+      </button>
+    </div>
+
+    <!-- Subscriber 2 -->
+    <div class="sub-box">
+      <h3>Subscriber 2</h3>
+      <p class="sub-value" *ngIf="sub2Score === null">—</p>
+      <p class="sub-value" *ngIf="sub2Score !== null">{{ sub2Score }}</p>
+      
+      <button (click)="subscribeTwo()" [disabled]="sub2Subscription !== null">
+        {{ sub2Subscription ? 'Subscribed' : 'Subscribe' }}
+      </button>
+    </div>
+
+  </div>
+
+</div>

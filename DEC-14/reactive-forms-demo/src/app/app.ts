@@ -5,8 +5,10 @@ import { EmployeeSkills } from './employee-skills/employee-skills';
 import { AddressManagement } from './address-management/address-management';
 import { PurchaseOrder } from './purchase-order/purchase-order';
 import { EmployeeWork } from './employee-work/employee-work';
+import { AccountRegistration } from './account-registration/account-registration';
+import { RxjsDemo } from './rxjs-demo/rxjs-demo';
 @Component({
-  imports: [RouterOutlet, EmployeeWork],
+  imports: [RouterOutlet, RxjsDemo],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

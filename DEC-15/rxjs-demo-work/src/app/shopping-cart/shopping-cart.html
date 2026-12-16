@@ -1,0 +1,34 @@
+<div class="container">
+  <h2>🛒 Shopping Cart</h2>
+
+  <div class="cart-box">
+    <p>Current Cart Count</p>
+    <h1>{{ cartCount }}</h1>
+    <button (click)="removeProduct()" [disabled]="cartCount === 0">- Remove</button>
+    <button (click)="addProduct()">+ Add Product</button>
+  </div>
+
+  <div class="subscribers">
+    <div class="card">
+      <h3>Subscriber 1</h3>
+      <p>{{ sub1 ? 'Subscribed' : 'Not subscribed' }}</p>
+      <p>{{ sub1 ? sub1Value : '—' }}</p>
+      <button (click)="toggleSub1()">{{ sub1 ? 'Unsubscribe' : 'Subscribe' }}</button>
+    </div>
+
+    <div class="card">
+      <h3>Subscriber 2</h3>
+      <p>{{ sub2 ? 'Subscribed' : 'Not subscribed' }}</p>
+      <p>{{ sub2 ? sub2Value : '—' }}</p>
+      <button (click)="toggleSub2()">{{ sub2 ? 'Unsubscribe' : 'Subscribe' }}</button>
+    </div>
+  </div>
+
+  <div class="console">
+    <p><strong>Console output</strong></p>
+    <p *ngIf="logs.length === 0">No subscriber output yet.</p>
+    <div *ngFor="let log of logs">{{ log }}</div>
+  </div>
+
+  <button class="reset-btn" (click)="resetDemo()">Reset Demo</button>
+</div>

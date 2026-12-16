@@ -1,0 +1,54 @@
+<div>
+  <h2>Post Management</h2>
+
+  @if (error()) {
+    <p style="color: red;">{{ error() }}</p>
+  }
+  @if (message()) {
+    <p style="color: green;">{{ message() }}</p>
+  }
+
+  <div>
+    <h3>Find Post by ID</h3>
+    <input type="number" [(ngModel)]="searchId" placeholder="Enter Post ID" />
+    <button (click)="findPost()">Get Post</button>
+
+    @if (selectedPost(); as post) {
+      <div>
+        <h4>#{{ post.id }} - {{ post.title }}</h4>
+        <p>{{ post.body }}</p>
+      </div>
+    }
+  </div>
+
+  <hr />
+
+  <div>
+    <h3>{{ editId ? 'Update Post #' + editId : 'Create Post' }}</h3>
+    <input type="text" [(ngModel)]="title" placeholder="Title" />
+    <br /><br />
+    <textarea [(ngModel)]="body" placeholder="Body"></textarea>
+    <br /><br />
+    <button (click)="savePost()">{{ editId ? 'Update' : 'Create' }}</button>
+    @if (editId) {
+      <button (click)="resetForm()">Cancel</button>
+    }
+  </div>
+
+  <hr />
+
+  <div>
+    <h3>All Posts</h3>
+    <button (click)="loadPosts()">Reload All</button>
+
+    @for (post of posts(); track post.id) {
+      <div>
+        <h4>#{{ post.id }} - {{ post.title }}</h4>
+        <p>{{ post.body }}</p>
+        <button (click)="editPost(post)">Edit</button>
+        <button (click)="deletePost(post.id)">Delete</button>
+      </div>
+      <hr />
+    }
+  </div>
+</div>

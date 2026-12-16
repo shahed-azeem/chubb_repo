@@ -1,0 +1,74 @@
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.scoreboard {
+  background-color: #123c24;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.scoreboard h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.run-buttons button {
+  margin: 5px;
+  padding: 8px 16px;
+  background: transparent;
+  color: white;
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.reset-row {
+  margin-top: 12px;
+}
+
+.reset-row button {
+  padding: 8px 20px;
+  background: transparent;
+  color: white;
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.subscribers-row {
+  display: flex;
+  gap: 15px;
+}
+
+.sub-box {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.sub-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.sub-box button {
+  padding: 8px 20px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.sub-box button:disabled {
+  background-color: #eee;
+  color: #666;
+  cursor: default;
+}
