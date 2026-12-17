@@ -1,0 +1,21 @@
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 16px 24px;
+  background-color: #1f334a;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  text-decoration: underline;
+}
+
+.container {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}

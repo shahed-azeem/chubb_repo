@@ -1,0 +1,15 @@
+<h1>Policy Details</h1>
+
+@if (selectedPolicy()) {
+  <div>
+    <h2>{{ selectedPolicy().name }}</h2>
+    <p>Policy ID: {{ selectedPolicy().id }}</p>
+    <p>Annual Premium: {{ selectedPolicy().premium | currency:'INR' }}</p>
+    <p>Coverage Amount: {{ selectedPolicy().coverage | currency:'INR' }}</p>
+    <p>Duration: {{ selectedPolicy().duration }}</p>
+  </div>
+} @else {
+  <p>Policy not found for ID {{ policyId() }}.</p>
+}
+
+<a routerLink="/policies">Back to Policies</a>
