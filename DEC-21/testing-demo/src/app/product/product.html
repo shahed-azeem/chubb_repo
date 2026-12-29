@@ -1,0 +1,12 @@
+<section class="product-card" aria-labelledby="product-heading">
+  <h2 id="product-heading">Product Discount Calculator</h2>
+  <p>Product price: ₹{{ productPrice() }}</p>
+  <button type="button" (click)="calculateFinalPrice()">
+    Calculate Discount
+  </button>
+  @if (finalPrice() !== null) {
+    <p class="final-price" aria-live="polite">
+      Final price: ₹{{ finalPrice() }}
+    </p>
+  }
+</section>

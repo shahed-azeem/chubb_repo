@@ -1,0 +1,46 @@
+﻿@* <h2>Student details</h2>
+
+<p>@ViewData["Name"]</p>
+<p>@ViewData["Age"]</p>
+<p>@ViewData["Course"]</p>
+<p>@ViewData["Marks"]</p> *@
+
+@* <h2>Students List</h2>
+
+@{
+    var students = ViewData["Students"] as List<string>;
+}
+
+@if (students != null)
+{
+    <ul>
+        @foreach (string student in students)
+        {
+            <p>@student</p>
+        }
+    </ul>
+} *@
+
+@* <h2>Student Details</h2>
+
+<p>@ViewBag.Name</p>
+<p>@ViewBag.Age</p>
+<p>@ViewBag.Course</p>
+<p>@ViewBag.Marks</p> *@
+
+@* @if (ViewBag.Students != null)
+{
+    <ul>
+        @foreach(string student in ViewBag.Students)
+        {
+            <p>@student</p>
+        }
+    </ul>
+} *@
+
+<h1>Student Details</h1>
+
+<p>Id: @Model.Id</p>
+<p>Name: @Model.Name</p>
+<p>Course: @Model.Course</p>
+<p>Marks: @Model.Marks</p>
