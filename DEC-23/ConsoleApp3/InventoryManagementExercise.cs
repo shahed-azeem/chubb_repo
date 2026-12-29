@@ -14,6 +14,7 @@ public class Product
         Name = name;
         Price = price;
         Quantity = quantity;
+        Quantity = quantity;
     }
 }
 

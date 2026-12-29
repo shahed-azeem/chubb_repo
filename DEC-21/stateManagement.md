@@ -9,7 +9,8 @@ Keeps application data strictly immutable and traceable.
 
 Scales well for large, enterprise-level Angular projects.
 
-Integrates seamlessly with Redux DevTools for time-travel debugging.
+Integrates seamlessly with the Redux DevTools for time-travel debugging.
+
 
 2. What is an Action?
 An Action is a plain object that acts as a message telling the Store that something happened in the application. Every action requires a unique type string and can optionally include a payload containing the data needed to update the state.

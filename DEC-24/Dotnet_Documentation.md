@@ -1,6 +1,6 @@
 .NET Core and ASP.NET Core
 1. What is .NET Core?
-.NET Core is Microsoft's modern, modular software platform built for creating fast, scalable applications that execute consistently across operating systems, including Windows, Linux, and macOS.
+.NET Core is a Microsoft's modern, modular software platform built for creating fast, scalable applications that execute consistently across operating systems, including Windows, Linux, and macOS.
 
 It supplies the Common Language Runtime (CLR), base class libraries, and command-line tools required to develop, compile, and host programs written primarily in C#, F#, or Visual Basic.
 
