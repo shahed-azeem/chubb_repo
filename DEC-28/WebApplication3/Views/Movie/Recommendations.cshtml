@@ -1,0 +1,10 @@
+﻿<h2>@ViewBag.Message</h2>
+
+<ul>
+    @foreach(string movie in ViewBag.Movies)
+    {
+        <li>@movie</li>
+    }
+</ul>
+
+<a asp-controller="Movie" asp-action="Index">Back to Movie Info</a>

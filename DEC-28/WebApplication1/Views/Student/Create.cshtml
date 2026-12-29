@@ -1,0 +1,23 @@
+﻿@model WebApplication2.Models.Student
+
+<h1>Student Registraion</h1>
+
+<form asp-controller="Student" asp-action="Create" method="post">
+    <label asp-for="Id">Student Id</label>
+    <input asp-for="Id">
+    <br/><br/>
+
+    <label asp-for="Name"></label>
+    <input asp-for="Name">
+    <br/><br/>
+
+    <label asp-for="Course"></label>
+    <input asp-for="Course">
+    <br/><br/>
+
+    <label asp-for="Marks"></label>
+    <input asp-for="Marks">
+    <br/><br/>
+
+    <button type="submit">Create Student</button>
+</form>
