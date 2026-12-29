@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "dgSpecHash": "z8H7lFSqlq4=",
+  "dgSpecHash": "d/77vgRPlEY=",
   "success": false,
-  "projectFilePath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication6/WebApplication6.csproj",
+  "projectFilePath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication4\\WebApplication6.csproj",
   "expectedPackageFiles": [
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.aspnetcore.openapi/11.0.0/microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.entityframeworkcore.design/11.0.1/microsoft.entityframeworkcore.design.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.entityframeworkcore.sqlserver/11.0.1/microsoft.entityframeworkcore.sqlserver.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.entityframeworkcore.tools/11.0.1/microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/swashbuckle.aspnetcore/11.0.1/swashbuckle.aspnetcore.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/swashbuckle.aspnetcore.swagger/11.0.1/swashbuckle.aspnetcore.swagger.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/swashbuckle.aspnetcore.swaggergen/11.0.1/swashbuckle.aspnetcore.swaggergen.11.0.1.nupkg.sha512",
-    "/Users/manideepkatamoni/.nuget/packages/swashbuckle.aspnetcore.swaggerui/11.0.1/swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.entityframeworkcore.design\\11.0.1\\microsoft.entityframeworkcore.design.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.entityframeworkcore.sqlserver\\11.0.1\\microsoft.entityframeworkcore.sqlserver.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\11.0.1\\microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\swashbuckle.aspnetcore\\11.0.1\\swashbuckle.aspnetcore.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\11.0.1\\swashbuckle.aspnetcore.swagger.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\11.0.1\\swashbuckle.aspnetcore.swaggergen.11.0.1.nupkg.sha512",
+    "C:\\Users\\azeez\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\11.0.1\\swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1202",
       "level": "Error",
       "message": "Package Microsoft.EntityFrameworkCore.Design 11.0.1 is not compatible with net10.0 (.NETCoreApp,Version=v10.0). Package Microsoft.EntityFrameworkCore.Design 11.0.1 supports: net11.0 (.NETCoreApp,Version=v11.0)",
-      "projectPath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication6/WebApplication6.csproj",
-      "filePath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication6/WebApplication6.csproj",
+      "projectPath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication4\\WebApplication6.csproj",
+      "filePath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication4\\WebApplication6.csproj",
       "libraryId": "Microsoft.EntityFrameworkCore.Design",
       "targetGraphs": [
         "net10.0"
@@ -31,8 +31,8 @@
       "code": "NU1202",
       "level": "Error",
       "message": "Package Microsoft.EntityFrameworkCore.SqlServer 11.0.1 is not compatible with net10.0 (.NETCoreApp,Version=v10.0). Package Microsoft.EntityFrameworkCore.SqlServer 11.0.1 supports: net11.0 (.NETCoreApp,Version=v11.0)",
-      "projectPath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication6/WebApplication6.csproj",
-      "filePath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication6/WebApplication6.csproj",
+      "projectPath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication4\\WebApplication6.csproj",
+      "filePath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication4\\WebApplication6.csproj",
       "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
       "targetGraphs": [
         "net10.0"

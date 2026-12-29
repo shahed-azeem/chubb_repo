@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication2/WebApplication2.csproj": {}
+    "C:\\training\\chubb_dec\\DEC-28\\WebApplication1\\WebApplication2.csproj": {}
   },
   "projects": {
-    "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication2/WebApplication2.csproj": {
+    "C:\\training\\chubb_dec\\DEC-28\\WebApplication1\\WebApplication2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication2/WebApplication2.csproj",
+        "projectUniqueName": "C:\\training\\chubb_dec\\DEC-28\\WebApplication1\\WebApplication2.csproj",
         "projectName": "WebApplication2",
-        "projectPath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication2/WebApplication2.csproj",
-        "packagesPath": "/Users/manideepkatamoni/.nuget/packages/",
-        "outputPath": "/Users/manideepkatamoni/Documents/Chubb-training-Repo/Dec-28th/WebApplication2/obj/",
+        "projectPath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication1\\WebApplication2.csproj",
+        "packagesPath": "C:\\Users\\azeez\\.nuget\\packages\\",
+        "outputPath": "C:\\training\\chubb_dec\\DEC-28\\WebApplication1\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/manideepkatamoni/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\azeez\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -64,7 +70,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,11.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",
