@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|c:\\training\\chubb_dec\\dec-30\\libraryexercise\\librarydapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|solutionrelative:librarydapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|c:\\training\\chubb_dec\\dec-30\\libraryexercise\\librarydapper\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|solutionrelative:librarydapper\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|c:\\training\\chubb_dec\\dec-30\\libraryexercise\\librarydapper\\librarydapperoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4870144-5669-4429-BA02-2109FC110E79}|LibraryDapper\\LibraryDapper.csproj|solutionrelative:librarydapper\\librarydapperoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A31A6E-8AF3-48A4-AD84-0C2DD95E6724}|LibraryADO\\LibraryADO.csproj|c:\\training\\chubb_dec\\dec-30\\libraryexercise\\libraryado\\libraryadooperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A31A6E-8AF3-48A4-AD84-0C2DD95E6724}|LibraryADO\\LibraryADO.csproj|solutionrelative:libraryado\\libraryadooperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A31A6E-8AF3-48A4-AD84-0C2DD95E6724}|LibraryADO\\LibraryADO.csproj|c:\\training\\chubb_dec\\dec-30\\libraryexercise\\libraryado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A31A6E-8AF3-48A4-AD84-0C2DD95E6724}|LibraryADO\\LibraryADO.csproj|solutionrelative:libraryado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryDapperOperations.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\LibraryDapperOperations.cs",
+              "RelativeDocumentMoniker": "LibraryDapper\\LibraryDapperOperations.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\LibraryDapperOperations.cs",
+              "RelativeToolTip": "LibraryDapper\\LibraryDapperOperations.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:04:02.842Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryDapper\\Models\\Book.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryDapper\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:03:29.241Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryDapper\\Program.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryDapper\\Program.cs",
+              "RelativeToolTip": "LibraryDapper\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:02:22.322Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryAdoOperations.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryADO\\LibraryAdoOperations.cs",
+              "RelativeDocumentMoniker": "LibraryADO\\LibraryAdoOperations.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryADO\\LibraryAdoOperations.cs",
+              "RelativeToolTip": "LibraryADO\\LibraryAdoOperations.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwLUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:04:28.392Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryADO\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryADO\\Program.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\libraryexercise\\LibraryADO\\Program.cs",
+              "RelativeToolTip": "LibraryADO\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T05:01:28.321Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

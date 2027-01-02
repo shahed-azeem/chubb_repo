@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\training\\chubb_dec\\DEC-30\\Jwt_Authentication_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4E8151-24F8-42AB-9C68-11D921BC5437}|JwtDemo\\JwtDemo.csproj|c:\\training\\chubb_dec\\dec-30\\jwt_authentication_demo\\jwtdemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4E8151-24F8-42AB-9C68-11D921BC5437}|JwtDemo\\JwtDemo.csproj|solutionrelative:jwtdemo\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4E8151-24F8-42AB-9C68-11D921BC5437}|JwtDemo\\JwtDemo.csproj|c:\\training\\chubb_dec\\dec-30\\jwt_authentication_demo\\jwtdemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4E8151-24F8-42AB-9C68-11D921BC5437}|JwtDemo\\JwtDemo.csproj|solutionrelative:jwtdemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\Jwt_Authentication_Demo\\JwtDemo\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "JwtDemo\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\Jwt_Authentication_Demo\\JwtDemo\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "JwtDemo\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T03:47:43.479Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\training\\chubb_dec\\DEC-30\\Jwt_Authentication_Demo\\JwtDemo\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "JwtDemo\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\training\\chubb_dec\\DEC-30\\Jwt_Authentication_Demo\\JwtDemo\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "JwtDemo\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T03:47:39.272Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibraryADO/LibraryADO.csproj" />
+  <Project Path="LibraryDapper/LibraryDapper.csproj" />
+</Solution>
